@@ -20,7 +20,7 @@ Com este perfil, quero registrar e compartilhar toda a minha evolução na área
 🎯 Objetivos
 Meu objetivo é me tornar um desenvolvedor capaz de criar sites, aplicativos e softwares que resolvam problemas reais e façam a diferença na vida das pessoas.
 
-Quero transformar minhas ideias em projetos cada vez maiores, aprender constantemente e, no futuro, criar algo que **ultrapasse fronteiras e alcance pessoas no mundo inteiro. 🌎🚀
+Quero transformar minhas ideias em projetos cada vez maiores, aprender constantemente e, no futuro, criar algo que ultrapasse fronteiras e alcance pessoas no mundo inteiro. 🌎🚀
 
 📫 Vamos nos conectar?
 
