@@ -32,7 +32,7 @@
 
 ---
 
-## 📫 Vamos nos conectar?
+## 📫 Vamos nos conectar?  (linkedin)www.linkedin.com/in/wesley-silva-soares-695094381
 
 Se você também gosta de tecnologia, programação e desenvolvimento de software, fique à vontade para acompanhar minha evolução por aqui.
 
